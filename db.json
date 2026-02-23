@@ -1,0 +1,69 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Créer la maquette UI",
+      "description": "Concevoir les wireframes pour les pages principales de l'application",
+      "priority": "high",
+      "status": "done",
+      "userId": 1
+    },
+    {
+      "id": "3",
+      "title": "Implémenter le store Redux",
+      "description": "Configurer Redux Toolkit avec les slices pour les tâches et les utilisateurs",
+      "priority": "high",
+      "status": "todo",
+      "userId": 2
+    },
+    {
+      "id": "4",
+      "title": "Créer les composants Kanban",
+      "description": "Développer les colonnes et les cartes de tâches avec le drag & drop",
+      "priority": "medium",
+      "status": "in-progress",
+      "userId": 1
+    },
+    {
+      "id": "5",
+      "title": "Ajouter la gestion des utilisateurs",
+      "description": "Page de liste, ajout et suppression des utilisateurs",
+      "priority": "medium",
+      "status": "done",
+      "userId": null
+    },
+    {
+      "id": "6",
+      "title": "Écrire les tests unitaires",
+      "description": "Tester les reducers, les selectors et les composants principaux",
+      "priority": "low",
+      "status": "in-progress",
+      "userId": 1
+    },
+    {
+      "id": "7",
+      "title": "Optimiser les performances",
+      "description": "Implémenter le lazy loading et le memoization des composants",
+      "priority": "low",
+      "status": "todo",
+      "userId": null
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "sara",
+      "avatar": "https://ui-avatars.com/api/?name=sara"
+    },
+    {
+      "id": "2",
+      "username": "youssef",
+      "avatar": "https://ui-avatars.com/api/?name=youssef"
+    },
+    {
+      "id": "3",
+      "username": "amine",
+      "avatar": "https://ui-avatars.com/api/?name=amine"
+    }
+  ]
+}
